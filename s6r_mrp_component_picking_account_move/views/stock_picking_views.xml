@@ -15,7 +15,7 @@
                     icon="book"
                     string="Journal Entries"
                     invisible="not account_move_ids"
-                    groups="account.group_account_readonly"
+                    groups="account.group_account_invoice"
                 >
                     <field name="account_move_ids" invisible="1" />
                 </button>
