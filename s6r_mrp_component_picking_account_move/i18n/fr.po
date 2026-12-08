@@ -1,0 +1,124 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* s6r_mrp_component_picking_account_move
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 15:07+0000\n"
+"PO-Revision-Date: 2026-12-08 15:07+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.module.module,description:base.module_s6r_mrp_component_picking_account_move
+msgid ""
+"\n"
+"Book the cost of the components picked for a manufacturing order.\n"
+"An internal location (e.g. the pre-production) can be excluded from the\n"
+"inventory valuation. Validating a picking towards such a location creates and\n"
+"posts a journal entry: the stock variation account is debited with the\n"
+"analytic distribution of the manufacturing order, the stock valuation account\n"
+"is credited. A return from this location creates the reverse entry. Moves\n"
+"supplied on order (MTO), consumables and moves without value are ignored.\n"
+msgstr ""
+"\n"
+"Passe en charge le coût des composants préparés pour un ordre de fabrication.\n"
+"Un emplacement interne (ex. la pré-production) peut être exclu de la\n"
+"valorisation de l'inventaire. La validation d'un bon vers cet emplacement crée\n"
+"et comptabilise une pièce comptable : le compte de variation des stocks est\n"
+"débité avec la distribution analytique de l'ordre de fabrication, le compte de\n"
+"valorisation des stocks est crédité. Un retour depuis cet emplacement crée la\n"
+"pièce inverse. Les mouvements approvisionnés sur commande (MTO), les\n"
+"consommables et les mouvements sans valeur sont ignorés.\n"
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.model.fields,field_description:s6r_mrp_component_picking_account_move.field_stock_location__display_name
+#: model:ir.model.fields,field_description:s6r_mrp_component_picking_account_move.field_stock_move__display_name
+#: model:ir.model.fields,field_description:s6r_mrp_component_picking_account_move.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.model.fields,field_description:s6r_mrp_component_picking_account_move.field_stock_location__exclude_from_valuation
+msgid "Exclude from Valuation"
+msgstr "Exclure de la valorisation"
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.model.fields,field_description:s6r_mrp_component_picking_account_move.field_stock_location__id
+#: model:ir.model.fields,field_description:s6r_mrp_component_picking_account_move.field_stock_move__id
+#: model:ir.model.fields,field_description:s6r_mrp_component_picking_account_move.field_stock_picking__id
+msgid "ID"
+msgstr ""
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.model,name:s6r_mrp_component_picking_account_move.model_stock_location
+msgid "Inventory Location"
+msgstr "Emplacement d'inventaire"
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.model.fields,field_description:s6r_mrp_component_picking_account_move.field_stock_picking__account_move_ids
+#: model_terms:ir.ui.view,arch_db:s6r_mrp_component_picking_account_move.view_picking_form
+msgid "Journal Entries"
+msgstr "Pièces comptables"
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.module.module,summary:base.module_s6r_mrp_component_picking_account_move
+msgid ""
+"Journal entry taking the MTS components out of the stock when their picking "
+"is validated"
+msgstr ""
+"Pièce comptable sortant du stock les composants MTS à la validation de leur "
+"bon de préparation"
+
+#. module: s6r_mrp_component_picking_account_move
+#. odoo-python
+#: code:addons/s6r_mrp_component_picking_account_move/models/stock_move.py:0
+msgid ""
+"Please set a Stock Valuation Account and its Stock Variation Account on the "
+"product category %(category)s to validate the move of %(product)s."
+msgstr ""
+"Veuillez définir un compte de valorisation des stocks et son compte de "
+"variation des stocks sur la catégorie de produits %(category)s pour valider "
+"le mouvement de %(product)s."
+
+#. module: s6r_mrp_component_picking_account_move
+#. odoo-python
+#: code:addons/s6r_mrp_component_picking_account_move/models/stock_move.py:0
+msgid ""
+"Please set the Journal for Inventory Valuation in the settings, or a Stock "
+"Journal on the product category %(category)s."
+msgstr ""
+"Veuillez définir le journal de valorisation de l'inventaire dans les "
+"paramètres, ou un journal de stock sur la catégorie de produits %(category)s."
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.module.module,shortdesc:base.module_s6r_mrp_component_picking_account_move
+msgid "Scalizer MRP Component Picking Account Move"
+msgstr "Scalizer Fabrication Pièce comptable des bons de préparation"
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.model,name:s6r_mrp_component_picking_account_move.model_stock_move
+msgid "Stock Move"
+msgstr "Mouvement de stock"
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.model.fields,help:s6r_mrp_component_picking_account_move.field_stock_location__exclude_from_valuation
+msgid ""
+"The products moved to this internal location leave the inventory valuation: "
+"validating the move creates a journal entry booking their cost on the stock "
+"variation account."
+msgstr ""
+"Les produits déplacés vers cet emplacement interne sortent de la "
+"valorisation de l'inventaire : la validation du mouvement crée une pièce "
+"comptable qui passe leur coût sur le compte de variation des stocks."
+
+#. module: s6r_mrp_component_picking_account_move
+#: model:ir.model,name:s6r_mrp_component_picking_account_move.model_stock_picking
+msgid "Transfer"
+msgstr "Transfert"

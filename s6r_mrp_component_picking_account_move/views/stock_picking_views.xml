@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Scalizer (<https://www.scalizer.fr>)
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl.html). -->
+<odoo>
+    <record id="view_picking_form" model="ir.ui.view">
+        <field name="name">stock.picking.form (s6r_mrp_component_picking_account_move)</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form" />
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button
+                    name="action_view_account_moves"
+                    type="object"
+                    class="oe_stat_button"
+                    icon="book"
+                    string="Journal Entries"
+                    invisible="not account_move_ids"
+                    groups="account.group_account_readonly"
+                >
+                    <field name="account_move_ids" invisible="1" />
+                </button>
+            </div>
+        </field>
+    </record>
+</odoo>
