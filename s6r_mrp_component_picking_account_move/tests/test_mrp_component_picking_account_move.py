@@ -139,7 +139,7 @@ class TestMrpComponentPickingAccountMove(TransactionCase):
         self.assertAlmostEqual(sum(backorder.account_move_ids.line_ids.mapped("debit")), 30)
 
     def test_return(self):
-        _production, picking = self._get_component_picking()
+        production, picking = self._get_component_picking()
         self._validate(picking)
         self.component.standard_price = 99
         return_picking = picking._create_return()
@@ -149,6 +149,7 @@ class TestMrpComponentPickingAccountMove(TransactionCase):
         self._validate(return_picking)
         account_move = return_picking.account_move_ids
         self.assertEqual(len(account_move), 1)
+        self.assertIn(production.name, account_move.ref)
         credit = self._get_line(account_move, self.variation_account)
         self.assertAlmostEqual(credit.credit, 20)
         self.assertEqual(credit.analytic_distribution, {str(self.analytic_account.id): 100})

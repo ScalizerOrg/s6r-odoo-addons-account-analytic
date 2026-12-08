@@ -45,7 +45,9 @@ class StockMove(models.Model):
         :rtype: mrp.production
         """
         self.ensure_one()
-        production = (self.origin_returned_move_id or self).move_dest_ids.raw_material_production_id
+        origin = self.origin_returned_move_id or self
+        # A return unlinks the original move from the component move: fall back on its production group
+        production = origin.move_dest_ids.raw_material_production_id or origin.production_group_id.production_ids
         return production if len(production) == 1 else self.env["mrp.production"]
 
     def _get_component_account_journal(self):
@@ -99,7 +101,10 @@ class StockMove(models.Model):
             "quantity": self._get_valued_qty(),
             "product_uom_id": product.uom_id.id,
         }
-        distribution = (self.origin_returned_move_id or self)._get_analytic_distribution()
+        distribution = (
+            self._get_component_production().analytic_distribution
+            or (self.origin_returned_move_id or self)._get_analytic_distribution()
+        )
         return [
             {
                 **common_vals,
