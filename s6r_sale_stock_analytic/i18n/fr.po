@@ -1,0 +1,43 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* s6r_sale_stock_analytic
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: s6r_sale_stock_analytic
+#: model:ir.module.module,description:base.module_s6r_sale_stock_analytic
+msgid ""
+"\n"
+"Propagate the analytic distribution of the sale order lines to the delivery\n"
+"moves generated at the confirmation of the order. The moves supplied on order\n"
+"(MTO) pass it on to their replenishment (purchase request, request for\n"
+"quotation, manufacturing order) through the procurement.\n"
+"    "
+msgstr ""
+"\n"
+"Propage la distribution analytique des lignes de commande de vente sur les\n"
+"mouvements de livraison générés à la confirmation de la commande. Les\n"
+"mouvements approvisionnés à la commande (MTO) la transmettent à leur\n"
+"réapprovisionnement (demande d'achat, demande de prix, ordre de fabrication)\n"
+"via l'approvisionnement.\n"
+"    "
+
+#. module: s6r_sale_stock_analytic
+#: model:ir.module.module,summary:base.module_s6r_sale_stock_analytic
+msgid "Propagate the analytic distribution of the sale order lines to the deliveries"
+msgstr ""
+"Propager la distribution analytique des lignes de vente sur les livraisons"
+
+#. module: s6r_sale_stock_analytic
+#: model:ir.module.module,shortdesc:base.module_s6r_sale_stock_analytic
+msgid "Scalizer Sale Stock Analytic"
+msgstr "Scalizer Analytique vente stock"
